@@ -1,6 +1,6 @@
 # People Analytics & Business Intelligence Portfolio
 
-> **Luis Muñoz** — People Insights & Data Analyst | Lisbon, Portugal  
+> **Luis Muñoz** — People Insights (HR) & Data Analyst | Lisbon, Portugal  
 > Bachelor's in Industrial & Organizational Psychology • Power BI (DAX, Power Query, RLS) • Tableau • Data Studio • SQL • Python • Excel • HRIS Data Quality  
 >
 > 🌐 **[Interactive Notion Portfolio Hub](https://app.notion.com/p/Luis-Mu-oz-People-Insights-Data-Analytics-Portfolio-44095cff9ef1809eae3dc2e064981306)** • 💼 **[LinkedIn Profile](https://www.linkedin.com/in/luismunozb/)** • 📧 **[email]**munoz.baute@gmail.com**
