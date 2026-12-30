@@ -1,0 +1,312 @@
+emp_id,employee_name,department_name,manager_name,position,gender,hire_date,termination_date,employment_status,exit_category,term_reason,annual_base_salary_usd,loaded_employer_cost_usd,performance_score,engagement_score,satisfaction_score,absences_days,recruitment_source
+10001,"Candie, Calvin",Production,Janet King,Production Manager,M,2016-01-28,,Active,Active,N/A-StillEmployed,72640.00,88620.80,Exceeds,5.00,3,14,Indeed
+10002,"Anderson, Linda",Production,Amy Dunn,Production Technician I,F,2012-01-09,,Active,Active,N/A-StillEmployed,57568.00,70232.96,Exceeds,5.00,5,15,LinkedIn
+10003,"Billis, Helen",Production,Brannon Miller,Production Technician I,F,2014-07-07,,Active,Active,N/A-StillEmployed,62910.00,76750.20,Exceeds,5.00,3,19,Indeed
+10004,"Lynch, Lindsay",Production,Webster Butler,Production Technician I,F,2011-11-07,2015-11-14,Voluntarily Terminated,Voluntary,Another position,47434.00,57869.48,Exceeds,5.00,4,17,Diversity Job Fair
+10005,"Patronick, Lucas",Software Engineering,Alex Sweetwater,Software Engineer,M,2011-11-07,2015-09-07,Voluntarily Terminated,Voluntary,Another position,108987.00,137323.62,Exceeds,5.00,5,13,Diversity Job Fair
+10006,"Driver, Elle",Sales,Lynn Daneault,Area Sales Manager,F,2011-01-10,,Active,Active,N/A-StillEmployed,74241.00,91687.64,Exceeds,4.77,5,14,Indeed
+10007,"Harrison, Kara",Production,Amy Dunn,Production Technician I,F,2014-05-12,,Active,Active,N/A-StillEmployed,62065.00,75719.30,Exceeds,4.76,4,5,CareerBuilder
+10008,"Lindsay, Leonara",IT/IS,Eric Dougall,IT Support,F,2011-01-21,,Active,Active,N/A-StillEmployed,51777.00,64721.25,Exceeds,4.64,4,14,Diversity Job Fair
+10009,"Jeannite, Tayana",Production,Ketsia Liebig,Production Technician II,F,2011-07-05,,Active,Active,N/A-StillEmployed,60724.00,74083.28,Exceeds,4.60,4,11,LinkedIn
+10010,"Zamora, Jennifer",IT/IS,Janet King,CIO,F,2010-04-10,,Active,Active,N/A-StillEmployed,220450.00,275562.50,Exceeds,4.60,5,16,Employee Referral
+10011,"Rivera, Haley",Production,Webster Butler,Production Technician I,F,2011-11-28,,Active,Active,N/A-StillEmployed,46738.00,57020.36,Exceeds,4.36,5,16,Google Search
+10012,"Barbossa, Hector",IT/IS,Simon Roup,Data Analyst,M,2014-11-10,,Active,Active,N/A-StillEmployed,92328.00,115410.00,Exceeds,4.28,4,9,Diversity Job Fair
+10013,"Torrence, Jack",Sales,Lynn Daneault,Area Sales Manager,M,2006-01-09,,Active,Active,N/A-StillEmployed,64397.00,79530.30,Exceeds,4.10,3,6,Indeed
+10014,"Veera, Abdellah",Production,Kissy Sullivan,Production Technician I,M,2012-08-13,2016-02-05,Voluntarily Terminated,Voluntary,maternity leave - did not return,58523.00,71398.06,Exceeds,4.50,5,15,LinkedIn
+10015,"Foss, Jason",IT/IS,Jennifer Zamora,IT Director,M,2011-04-15,,Active,Active,N/A-StillEmployed,178000.00,222500.00,Exceeds,5.00,5,15,Indeed
+10016,"Petrowsky, Thelma",IT/IS,Simon Roup,Data Analyst,F,2014-11-10,,Active,Active,N/A-StillEmployed,93554.00,116942.50,Exceeds,4.60,5,16,Employee Referral
+10017,"Liebig, Ketsia",Production,Janet King,Production Manager,F,2013-09-30,,Active,Active,N/A-StillEmployed,77915.00,95056.30,Exceeds,4.10,3,11,Website
+10018,"Girifalco, Evelyn",Production,Amy Dunn,Production Technician I,F,2014-09-29,,Active,Active,N/A-StillEmployed,57815.00,70534.30,Exceeds,3.90,4,3,Indeed
+10019,"Corleone, Vito",Production,Janet King,Director of Operations,M,2009-01-05,,Active,Active,N/A-StillEmployed,170500.00,208010.00,Exceeds,3.70,5,15,Indeed
+10020,"Robinson, Elias",Production,Brannon Miller,Production Technician I,M,2013-07-08,,Active,Active,N/A-StillEmployed,63353.00,77290.66,Exceeds,3.60,5,4,Employee Referral
+10021,"Osturnka, Adeel",Production,Kelley Spirea,Production Technician I,M,2013-09-30,,Active,Active,N/A-StillEmployed,47414.00,57845.08,Exceeds,5.00,3,13,LinkedIn
+10022,"Volk, Colleen",Production,Kelley Spirea,Production Technician I,F,2011-09-26,2016-02-08,Terminated for Cause,Involuntary,gross misconduct,49773.00,60723.06,Exceeds,4.30,5,18,Google Search
+10023,"Beak, Kimberly",Production,Kelley Spirea,Production Technician II,F,2016-07-21,,Active,Active,N/A-StillEmployed,70131.00,85559.82,Exceeds,4.40,3,16,Employee Referral
+10024,"Szabo, Andrew",Software Engineering,Alex Sweetwater,Software Engineer,M,2014-07-07,,Active,Active,N/A-StillEmployed,92989.00,117166.14,Exceeds,4.50,5,1,LinkedIn
+10025,"Monterro, Luisa",Production,Kissy Sullivan,Production Technician II,F,2013-05-13,,Active,Active,N/A-StillEmployed,72460.00,88401.20,Exceeds,4.70,3,1,Indeed
+10026,"Adinolfi, Wilson  K",Production,Michael Albert,Production Technician I,M,2011-07-05,,Active,Active,N/A-StillEmployed,62506.00,76257.32,Exceeds,4.60,5,1,LinkedIn
+10027,"Smith, Joe",Production,Elijiah Gray,Production Technician II,M,2014-09-29,,Active,Active,N/A-StillEmployed,60656.00,74000.32,Exceeds,4.30,3,4,Indeed
+10028,"Dougall, Eric",IT/IS,Jennifer Zamora,IT Manager - Support,M,2014-01-05,,Active,Active,N/A-StillEmployed,138888.00,173610.00,Exceeds,4.30,5,4,Indeed
+10029,"Clukey, Elijian",Production,Brannon Miller,Production Technician I,M,2016-07-06,,Active,Active,N/A-StillEmployed,50373.00,61455.06,Exceeds,4.10,4,5,Employee Referral
+10030,"Squatrito, Kristen",Production,David Stanley,Production Technician I,F,2013-05-13,2015-06-29,Voluntarily Terminated,Voluntary,unhappy,62425.00,76158.50,Exceeds,4.10,4,16,LinkedIn
+10031,"Gonzalez, Cayo",Production,Brannon Miller,Production Technician I,M,2011-07-11,,Active,Active,N/A-StillEmployed,59892.00,73068.24,Exceeds,4.50,4,1,Diversity Job Fair
+10032,"Peters, Lauren",Production,Ketsia Liebig,Production Technician II,F,2011-05-16,2013-02-04,Voluntarily Terminated,Voluntary,more money,57954.00,70703.88,Exceeds,4.20,5,12,Indeed
+10033,"Winthrop, Jordan",Production,Brannon Miller,Production Technician II,M,2013-01-07,2016-02-21,Voluntarily Terminated,Voluntary,retiring,70507.00,86018.54,Exceeds,5.00,3,7,LinkedIn
+10034,"Johnson, George",Production,Michael Albert,Production Technician I,M,2011-11-07,2018-04-29,Voluntarily Terminated,Voluntary,more money,46837.00,57141.14,Exceeds,4.70,4,9,CareerBuilder
+10035,"Lunquist, Lisa",Production,Elijiah Gray,Production Technician II,F,2013-08-19,,Active,Active,N/A-StillEmployed,73330.00,89462.60,Exceeds,4.20,4,19,Indeed
+10036,"Johnston, Yen",Production,Brannon Miller,Production Technician II,F,2014-07-07,,Active,Active,N/A-StillEmployed,63322.00,77252.84,Exceeds,4.30,3,1,LinkedIn
+10037,"Ngodup, Shari",Production,Brannon Miller,Production Technician I,F,2013-04-01,,Active,Active,N/A-StillEmployed,52984.00,64640.48,Exceeds,4.00,3,12,Diversity Job Fair
+10038,"LaRotonda, William",Admin Offices,Brandon R. LeBlanc,Accountant I,M,2014-01-06,,Active,Active,N/A-StillEmployed,64520.00,79359.60,Fully Meets,5.00,4,3,Website
+10039,"Singh, Nan",Admin Offices,Brandon R. LeBlanc,Administrative Assistant,F,2015-05-01,,Active,Active,N/A-StillEmployed,51920.00,63861.60,Fully Meets,5.00,3,2,Website
+10040,"Carter, Michelle",Sales,John Smith,Area Sales Manager,F,2014-08-18,,Active,Active,N/A-StillEmployed,71860.00,88747.10,Fully Meets,5.00,5,7,Indeed
+10041,"Ozark, Travis",Sales,John Smith,Area Sales Manager,M,2015-01-05,,Active,Active,N/A-StillEmployed,68829.00,85003.82,Fully Meets,5.00,5,18,Website
+10042,"Nguyen, Dheepa",Sales,Lynn Daneault,Area Sales Manager,F,2013-07-08,,Active,Active,N/A-StillEmployed,63695.00,78663.33,Fully Meets,5.00,5,2,Indeed
+10043,"Zhou, Julia",IT/IS,Simon Roup,Data Analyst,F,2015-03-30,,Active,Active,N/A-StillEmployed,89292.00,111615.00,Fully Meets,5.00,3,11,Employee Referral
+10044,"Tredinnick, Neville",IT/IS,Peter Monroe,Network Engineer,M,2015-01-05,2016-02-12,Voluntarily Terminated,Voluntary,medical issues,75281.00,94101.25,Fully Meets,5.00,3,11,CareerBuilder
+10045,"Turpin, Jumil",IT/IS,Peter Monroe,Network Engineer,M,2015-03-30,,Active,Active,N/A-StillEmployed,76029.00,95036.25,Fully Meets,5.00,4,8,Employee Referral
+10046,"Bernstein, Sean",Production,Amy Dunn,Production Technician I,M,2012-04-02,,Active,Active,N/A-StillEmployed,51044.00,62273.68,Fully Meets,5.00,3,13,Google Search
+10047,"Robinson, Alain",Production,Amy Dunn,Production Technician I,M,2011-01-10,2016-01-26,Voluntarily Terminated,Voluntary,attendance,50428.00,61522.16,Fully Meets,5.00,3,11,Indeed
+10048,"Wilber, Barry",Production,Amy Dunn,Production Technician I,M,2011-05-16,2015-09-07,Voluntarily Terminated,Voluntary,unhappy,55140.00,67270.80,Fully Meets,5.00,3,7,Website
+10049,"Fidelia,  Libby",Production,Brannon Miller,Production Technician I,F,2012-01-09,,Active,Active,N/A-StillEmployed,58530.00,71406.60,Fully Meets,5.00,5,19,Google Search
+10050,"Pham, Hong",Production,Brannon Miller,Production Technician I,M,2011-07-05,2012-11-30,Voluntarily Terminated,Voluntary,more money,64724.00,78963.28,Fully Meets,5.00,3,13,Google Search
+10051,"Gordon, David",Production,David Stanley,Production Technician I,M,2012-07-02,,Active,Active,N/A-StillEmployed,48285.00,58907.70,Fully Meets,5.00,3,2,LinkedIn
+10052,"Langton, Enrico",Production,David Stanley,Production Technician I,M,2012-07-09,,Active,Active,N/A-StillEmployed,46120.00,56266.40,Fully Meets,5.00,5,13,LinkedIn
+10053,"Maurice, Shana",Production,David Stanley,Production Technician I,F,2011-05-31,,Active,Active,N/A-StillEmployed,54132.00,66041.04,Fully Meets,5.00,4,8,Indeed
+10054,"Rose, Ashley",Production,David Stanley,Production Technician I,F,2014-01-06,,Active,Active,N/A-StillEmployed,60627.00,73964.94,Fully Meets,5.00,4,8,Website
+10055,"Beatrice, Courtney",Production,Elijiah Gray,Production Technician I,F,2011-04-04,,Active,Active,N/A-StillEmployed,59026.00,72011.72,Fully Meets,5.00,5,12,Google Search
+10056,"Darson, Jene'ya",Production,Elijiah Gray,Production Technician I,F,2012-07-02,,Active,Active,N/A-StillEmployed,57583.00,70251.26,Fully Meets,5.00,3,1,Indeed
+10057,"Lydon, Allison",Production,Elijiah Gray,Production Technician I,F,2015-02-16,,Active,Active,N/A-StillEmployed,52057.00,63509.54,Fully Meets,5.00,3,6,Website
+10058,"Rhoads, Thomas",Production,Elijiah Gray,Production Technician I,M,2011-05-16,2016-01-15,Voluntarily Terminated,Voluntary,retiring,45115.00,55040.30,Fully Meets,5.00,4,11,LinkedIn
+10059,"Gross, Paula",Production,Kelley Spirea,Production Technician I,F,2011-02-21,2014-01-11,Voluntarily Terminated,Voluntary,more money,63813.00,77851.86,Fully Meets,5.00,5,17,CareerBuilder
+10060,"Jhaveri, Sneha",Production,Kelley Spirea,Production Technician I,F,2014-01-06,,Active,Active,N/A-StillEmployed,60436.00,73731.92,Fully Meets,5.00,5,9,LinkedIn
+10061,"Bates, Norman",Production,Kelley Spirea,Production Technician I,M,2011-02-21,2017-08-04,Terminated for Cause,Involuntary,attendance,57834.00,70557.48,Fully Meets,5.00,4,20,Google Search
+10062,"Athwal, Sam",Production,Ketsia Liebig,Production Technician I,M,2013-09-30,,Active,Active,N/A-StillEmployed,59365.00,72425.30,Fully Meets,5.00,4,19,Employee Referral
+10063,"Newman, Richard",Production,Ketsia Liebig,Production Technician I,M,2014-05-12,,Active,Active,N/A-StillEmployed,48495.00,59163.90,Fully Meets,5.00,5,11,LinkedIn
+10064,"Eaton, Marianne",Production,Kissy Sullivan,Production Technician I,F,2011-04-04,2017-06-06,Voluntarily Terminated,Voluntary,military,60070.00,73285.40,Fully Meets,5.00,3,7,Google Search
+10065,"Rossetti, Bruno",Production,Kissy Sullivan,Production Technician I,M,2011-04-04,2018-08-13,Voluntarily Terminated,Voluntary,Another position,53180.00,64879.60,Fully Meets,5.00,5,4,Google Search
+10066,"Barton, Nader",Production,Michael Albert,Production Technician I,M,2012-09-24,2017-04-06,Voluntarily Terminated,Voluntary,Another position,52505.00,64056.10,Fully Meets,5.00,5,1,On-line Web application
+10067,"Chace, Beatrice",Production,Michael Albert,Production Technician I,F,2014-09-29,,Active,Active,N/A-StillEmployed,61656.00,75220.32,Fully Meets,5.00,4,11,Google Search
+10068,"Medeiros, Jennifer",Production,Michael Albert,Production Technician I,F,2015-03-30,,Active,Active,N/A-StillEmployed,55688.00,67939.36,Fully Meets,5.00,4,10,CareerBuilder
+10069,"Anderson, Carol",Production,Webster Butler,Production Technician I,F,2011-07-11,2016-09-06,Voluntarily Terminated,Voluntary,return to school,50825.00,62006.50,Fully Meets,5.00,4,2,Google Search
+10070,"DeGweck,  James",Production,Webster Butler,Production Technician I,M,2011-05-16,2016-06-08,Voluntarily Terminated,Voluntary,unhappy,55722.00,67980.84,Fully Meets,5.00,4,14,Indeed
+10071,"Sewkumar, Nori",Production,Webster Butler,Production Technician I,F,2013-09-30,,Active,Active,N/A-StillEmployed,50923.00,62126.06,Fully Meets,5.00,5,14,Google Search
+10072,"Whittier, Scott",Production,Webster Butler,Production Technician I,M,2011-01-10,2014-05-15,Voluntarily Terminated,Voluntary,hours,58371.00,71212.62,Fully Meets,5.00,5,11,LinkedIn
+10073,"Mancuso, Karen",Production,Amy Dunn,Production Technician II,F,2011-07-05,2012-08-19,Voluntarily Terminated,Voluntary,Another position,68407.00,83456.54,Fully Meets,5.00,4,16,LinkedIn
+10074,"Hankard, Earnest",Production,Kelley Spirea,Production Technician II,M,2013-11-11,,Active,Active,N/A-StillEmployed,64246.00,78380.12,Fully Meets,5.00,3,20,LinkedIn
+10075,"Hendrickson, Trina",Production,Kelley Spirea,Production Technician II,F,2011-01-10,2013-06-18,Voluntarily Terminated,Voluntary,hours,68099.00,83080.78,Fully Meets,5.00,3,15,CareerBuilder
+10076,"Carthy, B'rigit",Production,Ketsia Liebig,Production Technician II,F,2015-03-30,,Active,Active,N/A-StillEmployed,55315.00,67484.30,Fully Meets,5.00,5,16,LinkedIn
+10077,"Manchester, Robyn",Production,Webster Butler,Production Technician II,F,2016-05-11,,Active,Active,N/A-StillEmployed,62385.00,76109.70,Fully Meets,5.00,3,4,LinkedIn
+10078,"Oliver, Brooke",Production,Webster Butler,Production Technician II,F,2012-05-14,2013-08-19,Voluntarily Terminated,Voluntary,unhappy,71966.00,87798.52,Fully Meets,5.00,3,17,LinkedIn
+10079,"Navathe, Kurt",IT/IS,Brian Champaigne,Senior BI Developer,M,2017-02-10,,Active,Active,N/A-StillEmployed,87921.00,109901.25,Fully Meets,5.00,3,17,Indeed
+10080,"Foster-Baker, Amy",Admin Offices,Board of Directors,Sr. Accountant,F,2009-01-05,,Active,Active,N/A-StillEmployed,99351.00,122201.73,Fully Meets,5.00,3,3,Other
+10081,"Boutwell, Bonalyn",Admin Offices,Brandon R. LeBlanc,Sr. Accountant,F,2015-02-16,,Active,Active,N/A-StillEmployed,106367.00,130831.41,Fully Meets,5.00,4,4,Diversity Job Fair
+10082,"Carr, Claudia  N",IT/IS,Simon Roup,Sr. DBA,F,2016-06-30,,Active,Active,N/A-StillEmployed,100031.00,125038.75,Fully Meets,5.00,5,7,LinkedIn
+10083,"Cross, Noah",IT/IS,Peter Monroe,Sr. Network Engineer,M,2014-11-10,,Active,Active,N/A-StillEmployed,92329.00,115411.25,Fully Meets,5.00,3,5,Employee Referral
+10084,"Ait Sidi, Karthikeyan",IT/IS,Simon Roup,Sr. DBA,M,2015-03-30,2016-06-16,Voluntarily Terminated,Voluntary,career change,104437.00,130546.25,Fully Meets,4.96,3,17,Indeed
+10085,"Carabbio, Judith",Software Engineering,Alex Sweetwater,Software Engineer,F,2013-11-11,,Active,Active,N/A-StillEmployed,93396.00,117678.96,Fully Meets,4.96,4,3,Indeed
+10086,"Roper, Katie",IT/IS,Brian Champaigne,Data Architect,F,2017-01-07,,Active,Active,N/A-StillEmployed,150290.00,187862.50,Fully Meets,4.94,3,17,Indeed
+10087,"Leach, Dallas",Production,Kissy Sullivan,Production Technician I,F,2011-09-26,2018-08-19,Voluntarily Terminated,Voluntary,return to school,63676.00,77684.72,Fully Meets,4.88,3,17,CareerBuilder
+10088,"Alagbe,Trina",Production,Elijiah Gray,Production Technician I,F,2008-01-07,,Active,Active,N/A-StillEmployed,64991.00,79289.02,Fully Meets,4.84,5,15,Indeed
+10089,"King, Janet",Executive Office,Board of Directors,President & CEO,F,2012-07-02,,Active,Active,N/A-StillEmployed,250000.00,320000.00,Fully Meets,4.83,3,10,Indeed
+10090,"Spirea, Kelley",Production,Janet King,Production Manager,F,2012-10-02,,Active,Active,N/A-StillEmployed,65714.00,80171.08,Fully Meets,4.83,5,15,LinkedIn
+10091,"Shields, Seffi",Production,Amy Dunn,Production Technician I,F,2013-08-19,,Active,Active,N/A-StillEmployed,52087.00,63546.14,Fully Meets,4.81,4,15,LinkedIn
+10092,"Landa, Hans",Production,Janet King,Production Manager,M,2011-01-10,2015-12-12,Terminated for Cause,Involuntary,attendance,82758.00,100964.76,Fully Meets,4.78,4,9,Employee Referral
+10093,"Fitzpatrick, Michael  J",Production,Amy Dunn,Production Technician II,M,2011-05-16,2013-06-24,Voluntarily Terminated,Voluntary,hours,72609.00,88582.98,Fully Meets,4.76,5,20,Google Search
+10094,"Cornett, Lisa",Production,Kelley Spirea,Production Technician I,F,2015-01-05,,Active,Active,N/A-StillEmployed,63381.00,77324.82,Fully Meets,4.73,5,6,Indeed
+10095,"Sloan, Constance",Production,Michael Albert,Production Technician II,F,2009-10-26,2015-04-08,Voluntarily Terminated,Voluntary,maternity leave - did not return,63878.00,77931.16,Fully Meets,4.68,4,20,CareerBuilder
+10096,"Lundy, Susan",Production,Michael Albert,Production Technician II,F,2013-07-08,2016-09-15,Voluntarily Terminated,Voluntary,more money,67237.00,82029.14,Fully Meets,4.65,4,15,LinkedIn
+10097,"Harrington, Christie",Production,Webster Butler,Production Technician I,F,2012-01-09,2015-12-15,Voluntarily Terminated,Voluntary,retiring,52177.00,63655.94,Fully Meets,4.64,4,8,CareerBuilder
+10098,"Gray, Elijiah",Production,Janet King,Production Manager,M,2015-06-02,,Active,Active,N/A-StillEmployed,62957.00,76807.54,Fully Meets,4.63,3,2,Employee Referral
+10099,"Daneault, Lynn",Sales,Debra Houlihan,Sales Manager,F,2014-05-05,,Active,Active,N/A-StillEmployed,65729.00,81175.32,Fully Meets,4.62,4,8,Indeed
+10100,"Demita, Carla",Production,Kelley Spirea,Production Technician II,F,2011-04-04,2015-11-04,Voluntarily Terminated,Voluntary,more money,58275.00,71095.50,Fully Meets,4.62,5,1,Google Search
+10101,"Gonzalez, Maria",IT/IS,Peter Monroe,IT Support,F,2015-01-05,,Active,Active,N/A-StillEmployed,61242.00,76552.50,Fully Meets,4.61,4,11,Employee Referral
+10102,"True, Edward",Software Engineering,Alex Sweetwater,Software Engineer,M,2013-02-18,2018-04-15,Voluntarily Terminated,Voluntary,medical issues,100416.00,126524.16,Fully Meets,4.60,3,9,Diversity Job Fair
+10103,"Leruth, Giovanni",Sales,John Smith,Area Sales Manager,M,2012-04-30,,Active,Active,N/A-StillEmployed,70468.00,87027.98,Fully Meets,4.53,3,16,Website
+10104,"Nowlan, Kristie",Production,Elijiah Gray,Production Technician II,F,2014-11-10,,Active,Active,N/A-StillEmployed,66738.00,81420.36,Fully Meets,4.53,5,5,Indeed
+10105,"Dunn, Amy",Production,Janet King,Production Manager,F,2014-09-18,,Active,Active,N/A-StillEmployed,75188.00,91729.36,Fully Meets,4.52,4,4,Google Search
+10106,"Langford, Lindsey",Production,David Stanley,Production Technician II,F,2013-01-07,2014-03-31,Voluntarily Terminated,Voluntary,Another position,66074.00,80610.28,Fully Meets,4.52,3,20,Indeed
+10107,"Burke, Joelle",Production,Amy Dunn,Production Technician II,F,2012-03-05,,Active,Active,N/A-StillEmployed,63763.00,77790.86,Fully Meets,4.51,4,3,Employee Referral
+10108,"Champaigne, Brian",IT/IS,Jennifer Zamora,BI Director,M,2016-09-06,,Active,Active,N/A-StillEmployed,110929.00,138661.25,Fully Meets,4.50,5,8,Indeed
+10109,"Guilianno, Mike",Sales,John Smith,Area Sales Manager,M,2012-03-07,2014-10-31,Voluntarily Terminated,Voluntary,relocation out of area,71707.00,88558.15,Fully Meets,4.50,5,20,LinkedIn
+10110,"Martin, Sandra",Software Engineering,Alex Sweetwater,Software Engineer,F,2013-11-11,,Active,Active,N/A-StillEmployed,105688.00,133166.88,Fully Meets,4.50,5,14,Google Search
+10111,"Garcia, Raul",Production,David Stanley,Production Technician I,M,2015-03-30,,Active,Active,N/A-StillEmployed,52249.00,63743.78,Fully Meets,4.50,3,5,Employee Referral
+10112,"Horton, Jayne",IT/IS,Simon Roup,Database Administrator,F,2015-03-30,,Active,Active,N/A-StillEmployed,97999.00,122498.75,Fully Meets,4.48,5,4,Indeed
+10113,"Lajiri,  Jyoti",IT/IS,Peter Monroe,Sr. Network Engineer,M,2014-11-10,,Active,Active,N/A-StillEmployed,93206.00,116507.50,Fully Meets,4.46,5,7,Employee Referral
+10114,"Bachiochi, Linda",Production,Brannon Miller,Production Technician I,F,2009-07-06,,Active,Active,N/A-StillEmployed,47837.00,58361.14,Fully Meets,4.46,3,4,Diversity Job Fair
+10115,"Carey, Michael",Production,Kelley Spirea,Production Technician I,M,2014-03-31,,Active,Active,N/A-StillEmployed,52846.00,64472.12,Fully Meets,4.43,3,14,LinkedIn
+10116,"Miller, Brannon",Production,Janet King,Production Manager,M,2012-08-16,,Active,Active,N/A-StillEmployed,83667.00,102073.74,Fully Meets,4.37,3,2,Indeed
+10117,"Sullivan, Timothy",Production,Michael Albert,Production Technician I,M,2015-01-05,,Active,Active,N/A-StillEmployed,63025.00,76890.50,Fully Meets,4.36,5,10,Google Search
+10118,"Voldemort, Lord",IT/IS,Simon Roup,Database Administrator,M,2015-02-16,2017-02-22,Terminated for Cause,Involuntary,"no-call, no-show",113999.00,142498.75,Fully Meets,4.33,3,9,Employee Referral
+10119,"Soto, Julia",IT/IS,Eric Dougall,IT Support,F,2011-06-10,,Active,Active,N/A-StillEmployed,66593.00,83241.25,Fully Meets,4.30,3,19,LinkedIn
+10120,"Moumanil, Maliki",Production,Michael Albert,Production Technician II,M,2013-05-13,,Active,Active,N/A-StillEmployed,74417.00,90788.74,Fully Meets,4.29,5,11,LinkedIn
+10121,"Onque, Jasmine",Sales,Lynn Daneault,Area Sales Manager,F,2013-09-30,,Active,Active,N/A-StillEmployed,63051.00,77867.99,Fully Meets,4.28,3,1,Indeed
+10122,"Gerke, Melisa",Production,Elijiah Gray,Production Technician I,F,2011-11-07,2016-11-15,Voluntarily Terminated,Voluntary,hours,51505.00,62836.10,Fully Meets,4.24,4,2,Diversity Job Fair
+10123,"Tippett, Jeanette",Production,Brannon Miller,Production Technician I,F,2013-02-18,,Active,Active,N/A-StillEmployed,56339.00,68733.58,Fully Meets,4.21,5,4,Indeed
+10124,"Potts, Xana",Sales,Lynn Daneault,Area Sales Manager,F,2012-01-09,,Active,Active,N/A-StillEmployed,61844.00,76377.34,Fully Meets,4.20,5,9,Website
+10125,"Handschiegl, Joanne",Production,Michael Albert,Production Technician I,F,2011-11-28,,Active,Active,N/A-StillEmployed,54828.00,66890.16,Fully Meets,4.20,4,13,Google Search
+10126,"Saada, Adell",Software Engineering,Alex Sweetwater,Software Engineer,F,2012-11-05,,Active,Active,N/A-StillEmployed,86214.00,108629.64,Fully Meets,4.20,3,2,Indeed
+10127,"Warfield, Sarah",IT/IS,Peter Monroe,Sr. Network Engineer,F,2015-03-30,,Active,Active,N/A-StillEmployed,107226.00,134032.50,Fully Meets,4.20,4,7,Employee Referral
+10128,"Meads, Elizabeth",Production,Kelley Spirea,Production Technician I,F,2012-04-02,2016-11-11,Voluntarily Terminated,Voluntary,Another position,62659.00,76443.98,Fully Meets,4.18,4,17,Diversity Job Fair
+10129,"Heitzman, Anthony",Production,Ketsia Liebig,Production Technician I,M,2012-08-13,,Active,Active,N/A-StillEmployed,46998.00,57337.56,Fully Meets,4.17,4,1,Google Search
+10130,"Peterson, Ebonee",Production,Janet King,Production Manager,F,2010-10-25,2016-05-18,Voluntarily Terminated,Voluntary,Another position,74669.00,91096.18,Fully Meets,4.16,5,6,Indeed
+10131,"Quinn, Sean",Software Engineering,Janet King,Software Engineer,M,2011-02-21,2015-08-15,Voluntarily Terminated,Voluntary,career change,83363.00,105037.38,Fully Meets,4.15,4,4,Diversity Job Fair
+10132,"Crimmings,   Jean",Production,Michael Albert,Production Technician I,F,2016-07-06,,Active,Active,N/A-StillEmployed,56149.00,68501.78,Fully Meets,4.12,5,15,LinkedIn
+10133,"Dolan, Linda",IT/IS,Peter Monroe,IT Support,F,2015-01-05,,Active,Active,N/A-StillEmployed,70621.00,88276.25,Fully Meets,4.11,4,16,Employee Referral
+10134,"LeBlanc, Brandon  R",Admin Offices,Janet King,Shared Services Manager,M,2016-01-05,,Active,Active,N/A-StillEmployed,93046.00,114446.58,Fully Meets,4.10,4,20,CareerBuilder
+10135,"Woodson, Jason",Production,Kissy Sullivan,Production Technician II,M,2014-07-07,,Active,Active,N/A-StillEmployed,65893.00,80389.46,Fully Meets,4.07,4,13,LinkedIn
+10136,"Fancett, Nicole",Production,Webster Butler,Production Technician II,F,2014-02-17,,Active,Active,N/A-StillEmployed,65902.00,80400.44,Fully Meets,4.00,4,7,LinkedIn
+10137,"Linden, Mathew",Production,Kelley Spirea,Production Technician II,M,2013-07-08,,Active,Active,N/A-StillEmployed,63450.00,77409.00,Fully Meets,4.00,3,7,LinkedIn
+10138,"Jung, Judy",Production,Elijiah Gray,Production Technician I,F,2011-01-10,2016-04-01,Voluntarily Terminated,Voluntary,unhappy,61154.00,74607.88,Fully Meets,4.00,4,4,CareerBuilder
+10139,"Ivey, Rose",Production,Brannon Miller,Production Technician I,F,2013-08-19,,Active,Active,N/A-StillEmployed,51908.00,63327.76,Fully Meets,3.99,3,14,Indeed
+10140,"Ren, Kylo",Sales,John Smith,Area Sales Manager,M,2014-05-12,,Active,Active,N/A-StillEmployed,61809.00,76334.12,Fully Meets,3.98,3,4,CareerBuilder
+10141,"Theamstern, Sophia",Production,Amy Dunn,Production Technician I,F,2011-07-05,2016-09-05,Voluntarily Terminated,Voluntary,return to school,48413.00,59063.86,Fully Meets,3.98,4,1,Indeed
+10142,"Gill, Whitney",Sales,John Smith,Area Sales Manager,F,2014-07-07,2015-09-05,Terminated for Cause,Involuntary,attendance,59370.00,73321.95,Fully Meets,3.97,4,7,CareerBuilder
+10143,"Davis, Daniel",Production,Kissy Sullivan,Production Technician II,M,2011-11-07,,Active,Active,N/A-StillEmployed,56294.00,68678.68,Fully Meets,3.96,4,6,LinkedIn
+10144,"Vega, Vincent",Production,Janet King,Production Manager,M,2011-08-01,,Active,Active,N/A-StillEmployed,88976.00,108550.72,Fully Meets,3.93,3,19,Employee Referral
+10145,"Mckenna, Sandy",Production,Kissy Sullivan,Production Technician I,F,2013-01-07,,Active,Active,N/A-StillEmployed,62810.00,76628.20,Fully Meets,3.93,3,20,CareerBuilder
+10146,"Tejeda, Lenora",Production,Elijiah Gray,Production Technician II,F,2011-05-16,2017-07-08,Voluntarily Terminated,Voluntary,Another position,72202.00,88086.44,Fully Meets,3.93,3,3,Google Search
+10147,"Steans, Tyrone",Admin Offices,Brandon R. LeBlanc,Accountant I,M,2014-09-29,,Active,Active,N/A-StillEmployed,63003.00,77493.69,Fully Meets,3.90,5,9,Indeed
+10148,"Panjwani, Nina",Production,Elijiah Gray,Production Technician I,F,2011-02-07,2014-01-12,Voluntarily Terminated,Voluntary,Another position,63515.00,77488.30,Fully Meets,3.89,4,7,Google Search
+10149,"Roehrich, Bianca",IT/IS,Simon Roup,Principal Data Architect,F,2015-01-05,2018-11-10,Voluntarily Terminated,Voluntary,Another position,120000.00,150000.00,Fully Meets,3.88,3,12,LinkedIn
+10150,"Cady, Max",Software Engineering,Jennifer Zamora,Software Engineering Manager,M,2011-08-15,,Active,Active,N/A-StillEmployed,77692.00,97891.92,Fully Meets,3.84,3,4,Google Search
+10151,"Morway, Tanya",IT/IS,Peter Monroe,Network Engineer,F,2015-02-16,,Active,Active,N/A-StillEmployed,52599.00,65748.75,Fully Meets,3.81,3,6,CareerBuilder
+10152,"Rarrick, Quinn",Production,Michael Albert,Production Technician I,M,2011-09-26,2018-04-07,Voluntarily Terminated,Voluntary,more money,61729.00,75309.38,Fully Meets,3.80,5,19,Indeed
+10153,"Smith, Leigh Ann",Admin Offices,Brandon R. LeBlanc,Administrative Assistant,F,2011-09-26,2013-09-25,Voluntarily Terminated,Voluntary,career change,55000.00,67650.00,Fully Meets,3.80,4,17,Diversity Job Fair
+10154,"Chang, Donovan  E",Production,Webster Butler,Production Technician I,M,2013-07-08,,Active,Active,N/A-StillEmployed,60380.00,73663.60,Fully Meets,3.80,5,4,LinkedIn
+10155,"Del Bosque, Keyla",Software Engineering,Alex Sweetwater,Software Engineer,F,2012-01-09,,Active,Active,N/A-StillEmployed,101199.00,127510.74,Fully Meets,3.79,5,8,CareerBuilder
+10156,"Johnson, Noelle",IT/IS,Simon Roup,Database Administrator,F,2015-01-05,,Active,Active,N/A-StillEmployed,105700.00,132125.00,Fully Meets,3.75,3,2,Indeed
+10157,"Smith, Sade",Production,Ketsia Liebig,Production Technician I,F,2013-11-11,,Active,Active,N/A-StillEmployed,58939.00,71905.58,Fully Meets,3.73,3,16,Employee Referral
+10158,"Sullivan, Kissy",Production,Janet King,Production Manager,F,2009-01-08,,Active,Active,N/A-StillEmployed,63682.00,77692.04,Fully Meets,3.73,4,12,Indeed
+10159,"Gentry, Mildred",Production,Michael Albert,Production Technician I,F,2015-03-30,,Active,Active,N/A-StillEmployed,51337.00,62631.14,Fully Meets,3.73,3,19,LinkedIn
+10160,"Huynh, Ming",Production,Amy Dunn,Production Technician II,F,2011-02-21,2013-04-01,Voluntarily Terminated,Voluntary,unhappy,68182.00,83182.04,Fully Meets,3.72,3,18,Google Search
+10161,"Terry, Sharlene",Sales,Lynn Daneault,Area Sales Manager,F,2014-09-29,,Active,Active,N/A-StillEmployed,58370.00,72086.95,Fully Meets,3.69,3,18,Indeed
+10162,"Roby, Lori",IT/IS,Simon Roup,Data Analyst,F,2015-02-16,,Active,Active,N/A-StillEmployed,89883.00,112353.75,Fully Meets,3.69,5,15,Employee Referral
+10163,"Foreman, Tanya",Production,Ketsia Liebig,Production Technician II,F,2011-04-04,2013-01-09,Voluntarily Terminated,Voluntary,career change,55965.00,68277.30,Fully Meets,3.66,3,6,Google Search
+10164,"Pitt, Brad",Production,David Stanley,Production Technician I,M,2007-11-05,,Active,Active,N/A-StillEmployed,47001.00,57341.22,Fully Meets,3.66,3,15,Google Search
+10165,"Kreuger, Freddy",Sales,John Smith,Area Sales Manager,M,2011-03-07,,Active,Active,N/A-StillEmployed,71339.00,88103.67,Fully Meets,3.65,5,20,Diversity Job Fair
+10166,"Kinsella, Kathleen",Production,Webster Butler,Production Technician I,F,2011-09-26,2015-06-04,Voluntarily Terminated,Voluntary,more money,54005.00,65886.10,Fully Meets,3.60,5,16,Google Search
+10167,"Hitchcock, Alfred",Sales,John Smith,Area Sales Manager,M,2014-08-18,,Active,Active,N/A-StillEmployed,70545.00,87123.08,Fully Meets,3.60,5,9,Indeed
+10168,"Cierpiszewski, Caroline",Production,Ketsia Liebig,Production Technician I,F,2011-10-03,,Active,Active,N/A-StillEmployed,64816.00,79075.52,Fully Meets,3.58,5,3,Indeed
+10169,"Sander, Kamrin",Production,Elijiah Gray,Production Technician I,F,2014-09-29,,Active,Active,N/A-StillEmployed,56147.00,68499.34,Fully Meets,3.51,3,2,LinkedIn
+10170,"Kirill, Alexandra",Production,Amy Dunn,Production Technician I,F,2011-09-26,2014-01-09,Voluntarily Terminated,Voluntary,more money,45433.00,55428.26,Fully Meets,3.49,4,6,Google Search
+10171,"Perry, Shakira",Production,Amy Dunn,Production Technician I,F,2011-05-16,2015-10-25,Voluntarily Terminated,Voluntary,medical issues,45998.00,56117.56,Fully Meets,3.45,4,5,LinkedIn
+10172,"Wang, Charlie",IT/IS,Brian Champaigne,Senior BI Developer,M,2017-02-15,,Active,Active,N/A-StillEmployed,84903.00,106128.75,Fully Meets,3.42,4,17,Indeed
+10173,"Tannen, Biff",IT/IS,Brian Champaigne,BI Developer,M,2017-04-20,,Active,Active,N/A-StillEmployed,90100.00,112625.00,Fully Meets,3.40,3,14,Indeed
+10174,"Wolk, Hang  T",Production,David Stanley,Production Technician II,F,2014-09-29,,Active,Active,N/A-StillEmployed,60446.00,73744.12,Fully Meets,3.40,4,14,LinkedIn
+10175,"Bozzi, Charles",Production,Janet King,Production Manager,M,2013-09-30,2014-08-07,Voluntarily Terminated,Voluntary,retiring,74312.00,90660.64,Fully Meets,3.39,3,14,Indeed
+10176,"Kretschmer, John",Production,Brannon Miller,Production Technician I,M,2011-01-10,,Active,Active,N/A-StillEmployed,63973.00,78047.06,Fully Meets,3.38,3,17,Indeed
+10177,"Brill, Donna",Production,David Stanley,Production Technician I,F,2012-04-02,2013-06-15,Voluntarily Terminated,Voluntary,Another position,53492.00,65260.24,Fully Meets,3.35,4,6,Google Search
+10178,"Simard, Kramer",IT/IS,Simon Roup,Data Analyst,M,2015-01-05,,Active,Active,N/A-StillEmployed,87826.00,109782.50,Fully Meets,3.32,3,16,Employee Referral
+10179,"Shepard, Anita",IT/IS,Peter Monroe,Network Engineer,F,2014-09-30,,Active,Active,N/A-StillEmployed,50750.00,63437.50,Fully Meets,3.31,3,7,LinkedIn
+10180,"Soze, Keyser",IT/IS,Peter Monroe,Sr. Network Engineer,M,2016-06-30,,Active,Active,N/A-StillEmployed,87565.00,109456.25,Fully Meets,3.27,4,13,LinkedIn
+10181,"Burkett, Benjamin",Production,Ketsia Liebig,Production Technician II,M,2011-04-04,,Active,Active,N/A-StillEmployed,62162.00,75837.64,Fully Meets,3.25,5,15,Indeed
+10182,"Howard, Estelle",Admin Offices,Brandon R. LeBlanc,Administrative Assistant,F,2015-02-16,2015-04-15,Terminated for Cause,Involuntary,"no-call, no-show",49920.00,61401.60,Fully Meets,3.24,3,6,Indeed
+10183,"Von Massenbach, Anna",Production,Michael Albert,Production Technician I,F,2015-07-05,,Active,Active,N/A-StillEmployed,62068.00,75722.96,Fully Meets,3.21,3,7,LinkedIn
+10184,"Buccheri, Joseph",Production,Webster Butler,Production Technician II,M,2014-09-29,,Active,Active,N/A-StillEmployed,65288.00,79651.36,Fully Meets,3.19,3,9,Google Search
+10185,"Ndzi, Horia",Production,Amy Dunn,Production Technician I,M,2013-04-01,2016-05-25,Voluntarily Terminated,Voluntary,more money,46664.00,56930.08,Fully Meets,3.18,3,10,Employee Referral
+10186,"Linares, Marilyn",Production,Michael Albert,Production Technician I,F,2011-07-05,2018-09-26,Voluntarily Terminated,Voluntary,unhappy,52624.00,64201.28,Fully Meets,3.18,4,16,Indeed
+10187,"Power, Morissa",Production,Kissy Sullivan,Production Technician I,F,2011-05-16,2018-06-04,Voluntarily Terminated,Voluntary,Another position,46799.00,57094.78,Fully Meets,3.17,4,14,Google Search
+10188,"Bunbury, Jessica",Sales,John Smith,Area Sales Manager,F,2011-08-15,2014-08-02,Voluntarily Terminated,Voluntary,Another position,74326.00,91792.61,Fully Meets,3.14,5,19,Google Search
+10189,"Ferguson, Susan",Production,Webster Butler,Production Technician I,F,2011-11-07,2016-05-17,Voluntarily Terminated,Voluntary,military,57748.00,70452.56,Fully Meets,3.13,3,16,Google Search
+10190,"Walker, Roger",Production,Ketsia Liebig,Production Technician II,M,2014-08-18,,Active,Active,N/A-StillEmployed,66541.00,81180.02,Fully Meets,3.11,5,4,Employee Referral
+10191,"MacLennan, Samuel",Production,Amy Dunn,Production Technician I,M,2012-09-24,2017-09-26,Voluntarily Terminated,Voluntary,hours,52788.00,64401.36,Fully Meets,3.08,4,18,Indeed
+10192,"Keatts, Kramer",Production,Michael Albert,Production Technician I,M,2013-09-30,,Active,Active,N/A-StillEmployed,50482.00,61588.04,Fully Meets,3.07,4,10,Indeed
+10193,"Costello, Frank",IT/IS,Simon Roup,Data Analyst,M,2015-03-30,,Active,Active,N/A-StillEmployed,83552.00,104440.00,Fully Meets,3.04,3,2,Indeed
+10194,"Andreola, Colby",Software Engineering,Alex Sweetwater,Software Engineer,F,2014-11-10,,Active,Active,N/A-StillEmployed,95660.00,120531.60,Fully Meets,3.04,3,19,LinkedIn
+10195,"Homberger, Adrienne  J",Production,Michael Albert,Production Technician II,F,2011-08-15,2012-04-07,Voluntarily Terminated,Voluntary,relocation out of area,63478.00,77443.16,Fully Meets,3.03,5,16,Indeed
+10196,"Akinkuolie, Sarah",Production,Kissy Sullivan,Production Technician II,F,2011-07-05,2012-09-24,Voluntarily Terminated,Voluntary,hours,64955.00,79245.10,Fully Meets,3.02,3,3,LinkedIn
+10197,"DeVito, Tommy",IT/IS,Brian Champaigne,BI Developer,M,2017-02-15,,Active,Active,N/A-StillEmployed,96820.00,121025.00,Fully Meets,3.01,5,15,Indeed
+10198,"Roup,Simon",IT/IS,Jennifer Zamora,IT Manager - DB,M,2013-01-20,,Active,Active,N/A-StillEmployed,140920.00,176150.00,Fully Meets,3.60,5,13,Indeed
+10199,"Booth, Frank",IT/IS,Simon Roup,Enterprise Architect,M,2014-02-17,2016-02-19,Terminated for Cause,Involuntary,Learned that he is a gangster,103613.00,129516.25,Fully Meets,3.50,5,2,LinkedIn
+10200,"Chigurh, Anton",Sales,Lynn Daneault,Area Sales Manager,M,2012-05-14,,Active,Active,N/A-StillEmployed,66808.00,82507.88,Fully Meets,3.00,5,17,Employee Referral
+10201,"Hunts, Julissa",Production,Elijiah Gray,Production Technician II,F,2016-06-06,,Active,Active,N/A-StillEmployed,69340.00,84594.80,Fully Meets,3.00,5,4,LinkedIn
+10202,"McKinzie, Jac",Sales,Lynn Daneault,Area Sales Manager,M,2016-07-06,,Active,Active,N/A-StillEmployed,63291.00,78164.39,Fully Meets,3.40,4,7,Website
+10203,"Bugali, Josephine",Production,Kissy Sullivan,Production Technician I,F,2013-11-11,,Active,Active,N/A-StillEmployed,64375.00,78537.50,Fully Meets,3.50,5,17,Diversity Job Fair
+10204,"Wilkes, Annie",Production,Ketsia Liebig,Production Technician I,F,2011-01-10,2012-05-14,Voluntarily Terminated,Voluntary,Another position,58062.00,70835.64,Fully Meets,3.60,5,9,Google Search
+10205,"Valentin,Jackie",Sales,John Smith,Area Sales Manager,F,2011-07-05,,Active,Active,N/A-StillEmployed,57859.00,71455.87,Fully Meets,2.81,3,16,Indeed
+10206,"Nguyen, Lei-Ming",Production,David Stanley,Production Technician I,F,2013-07-08,,Active,Active,N/A-StillEmployed,62061.00,75714.42,Fully Meets,3.60,5,4,LinkedIn
+10207,"Dobrin, Denisa  S",Production,David Stanley,Production Technician I,F,2012-04-02,,Active,Active,N/A-StillEmployed,46335.00,56528.70,Fully Meets,3.40,5,15,CareerBuilder
+10208,"Knapp, Bradley  J",Production,Ketsia Liebig,Production Technician I,M,2014-02-17,,Active,Active,N/A-StillEmployed,46654.00,56917.88,Fully Meets,3.10,3,3,LinkedIn
+10209,"Sutwell, Barbara",Production,Elijiah Gray,Production Technician I,F,2012-05-14,,Active,Active,N/A-StillEmployed,59238.00,72270.36,Fully Meets,3.40,5,13,Indeed
+10210,"Chan, Lin",Production,Elijiah Gray,Production Technician I,F,2014-05-12,,Active,Active,N/A-StillEmployed,54237.00,66169.14,Fully Meets,3.30,4,11,Indeed
+10211,"Dunne, Amy",Production,Ketsia Liebig,Production Technician I,F,2010-04-26,,Active,Active,N/A-StillEmployed,62514.00,76267.08,Fully Meets,2.90,3,6,Google Search
+10212,"Daniele, Ann",IT/IS,Peter Monroe,Sr. Network Engineer,F,2014-11-10,,Active,Active,N/A-StillEmployed,85028.00,106285.00,Fully Meets,3.10,5,19,LinkedIn
+10213,"Monkfish, Erasumus",Production,David Stanley,Production Technician II,M,2011-11-07,,Active,Active,N/A-StillEmployed,58207.00,71012.54,Fully Meets,3.70,3,14,LinkedIn
+10214,"Hutter, Rosalie",Production,Webster Butler,Production Technician II,F,2015-06-05,,Active,Active,N/A-StillEmployed,64995.00,79293.90,Fully Meets,4.50,3,6,Indeed
+10215,"Ndzi, Colombui",Production,Webster Butler,Production Technician I,M,2011-09-26,2014-04-04,Voluntarily Terminated,Voluntary,return to school,50470.00,61573.40,Fully Meets,4.30,3,19,Diversity Job Fair
+10216,"Myers, Michael",Production,Kissy Sullivan,Production Technician I,M,2013-07-08,,Active,Active,N/A-StillEmployed,57575.00,70241.50,Fully Meets,4.10,4,13,LinkedIn
+10217,"Petingill, Shana",Production,Brannon Miller,Production Technician II,F,2012-04-02,,Active,Active,N/A-StillEmployed,74226.00,90555.72,Fully Meets,4.30,3,14,LinkedIn
+10218,"Gosciminski, Phylicia",Production,Kissy Sullivan,Production Technician II,F,2013-09-30,,Active,Active,N/A-StillEmployed,66149.00,80701.78,Fully Meets,4.40,5,1,Google Search
+10219,"Mahoney, Lauren",Production,Ketsia Liebig,Production Technician I,F,2014-01-06,,Active,Active,N/A-StillEmployed,45395.00,55381.90,Fully Meets,4.60,4,14,LinkedIn
+10220,"Clayton, Rick",IT/IS,Eric Dougall,IT Support,M,2012-09-05,,Active,Active,N/A-StillEmployed,68678.00,85847.50,Fully Meets,4.70,3,2,Indeed
+10221,"Tavares, Desiree",Production,Webster Butler,Production Technician I,F,2009-04-27,2013-04-01,Voluntarily Terminated,Voluntary,Another position,60754.00,74119.88,Fully Meets,4.50,5,11,Diversity Job Fair
+10222,"Ruiz, Ricardo",IT/IS,Jennifer Zamora,IT Manager - DB,M,2012-01-09,2015-11-04,Voluntarily Terminated,Voluntary,hours,148999.00,186248.75,Fully Meets,4.30,4,8,Diversity Job Fair
+10223,"Moran, Patrick",Production,Kelley Spirea,Production Technician II,M,2012-01-09,,Active,Active,N/A-StillEmployed,72106.00,87969.32,Fully Meets,4.10,4,12,Diversity Job Fair
+10224,"Robertson, Peter",Production,Kissy Sullivan,Production Technician II,M,2011-07-05,2012-02-08,Voluntarily Terminated,Voluntary,Another position,55578.00,67805.16,Fully Meets,4.20,5,13,Indeed
+10225,"Punjabhi, Louis",Production,Kelley Spirea,Production Technician I,M,2014-01-06,,Active,Active,N/A-StillEmployed,59472.00,72555.84,Fully Meets,4.80,3,14,Employee Referral
+10226,"Biden, Lowan  M",Production,Ketsia Liebig,Production Technician I,F,2013-08-19,,Active,Active,N/A-StillEmployed,64919.00,79201.18,Fully Meets,4.20,3,2,Indeed
+10227,"Jackson, Maryellen",Production,David Stanley,Production Technician I,F,2012-11-05,,Active,Active,N/A-StillEmployed,61242.00,74715.24,Fully Meets,4.10,3,7,LinkedIn
+10228,"Goeth, Amon",IT/IS,Peter Monroe,IT Support,M,2015-03-30,,Active,Active,N/A-StillEmployed,74679.00,93348.75,Fully Meets,4.30,5,20,LinkedIn
+10229,"Salter, Jason",IT/IS,Simon Roup,Data Analyst,M,2015-01-05,2015-10-31,Voluntarily Terminated,Voluntary,hours,88527.00,110658.75,Fully Meets,4.20,3,2,LinkedIn
+10230,"Roberson, May",Production,David Stanley,Production Technician II,F,2011-09-26,2011-10-22,Voluntarily Terminated,Voluntary,return to school,64971.00,79264.62,Fully Meets,4.50,4,10,Google Search
+10231,"Khemmich, Bartholemew",Sales,Lynn Daneault,Area Sales Manager,M,2013-08-19,,Active,Active,N/A-StillEmployed,65310.00,80657.85,Fully Meets,4.30,5,13,Indeed
+10232,"Le, Binh",IT/IS,Brian Champaigne,Senior BI Developer,F,2016-10-02,,Active,Active,N/A-StillEmployed,81584.00,101980.00,Fully Meets,4.10,5,2,Indeed
+10233,"Sahoo, Adil",Production,Kelley Spirea,Production Technician II,M,2010-08-30,,Active,Active,N/A-StillEmployed,57975.00,70729.50,Fully Meets,4.10,3,13,CareerBuilder
+10234,"Gruber, Hans",IT/IS,Brian Champaigne,BI Developer,M,2017-04-20,,Active,Active,N/A-StillEmployed,99020.00,123775.00,Fully Meets,4.20,5,8,Indeed
+10235,"England, Rex",Production,Kelley Spirea,Production Technician I,M,2014-03-31,,Active,Active,N/A-StillEmployed,54285.00,66227.70,Fully Meets,4.20,3,3,Employee Referral
+10236,"Jacobi, Hannah",Production,Kissy Sullivan,Production Technician I,F,2013-09-30,,Active,Active,N/A-StillEmployed,45069.00,54984.18,Fully Meets,4.30,5,7,Employee Referral
+10237,"Good, Susan",Production,David Stanley,Production Technician II,F,2014-05-12,,Active,Active,N/A-StillEmployed,66825.00,81526.50,Fully Meets,4.60,3,20,LinkedIn
+10238,"Brown, Mia",Admin Offices,Brandon R. LeBlanc,Accountant I,F,2008-10-27,,Active,Active,N/A-StillEmployed,63000.00,77490.00,Fully Meets,4.50,2,14,Diversity Job Fair
+10239,"Rachael, Maggie",IT/IS,Brian Champaigne,BI Developer,F,2016-10-02,,Active,Active,N/A-StillEmployed,95920.00,119900.00,Fully Meets,4.40,4,10,Indeed
+10240,"Chivukula, Enola",Production,Amy Dunn,Production Technician I,F,2011-06-27,2015-11-15,Voluntarily Terminated,Voluntary,relocation out of area,64786.00,79038.92,Fully Meets,4.30,4,3,Indeed
+10241,"Strong, Caitrin",Sales,John Smith,Area Sales Manager,F,2010-09-27,,Active,Active,N/A-StillEmployed,60120.00,74248.20,Fully Meets,4.10,4,18,Indeed
+10242,"Barbara, Thomas",Production,Kissy Sullivan,Production Technician I,M,2012-04-02,2016-09-19,Voluntarily Terminated,Voluntary,unhappy,47211.00,57597.42,Fully Meets,4.20,3,15,Diversity Job Fair
+10243,"Gold, Shenice",Production,Ketsia Liebig,Production Technician I,F,2013-11-11,,Active,Active,N/A-StillEmployed,53018.00,64681.96,Fully Meets,4.30,5,7,Indeed
+10244,"Kampew, Donysha",Sales,Debra Houlihan,Sales Manager,F,2011-11-07,2014-04-24,Voluntarily Terminated,Voluntary,maternity leave - did not return,68999.00,85213.77,Fully Meets,4.50,5,2,Google Search
+10245,"Becker, Renee",IT/IS,Simon Roup,Database Administrator,F,2014-07-07,2015-09-12,Terminated for Cause,Involuntary,performance,110000.00,137500.00,Fully Meets,4.50,4,8,Google Search
+10246,"Goble, Taisha",IT/IS,Simon Roup,Database Administrator,F,2015-02-16,2015-03-15,Terminated for Cause,Involuntary,"no-call, no-show",114800.00,143500.00,Fully Meets,4.60,4,10,Indeed
+10247,"Engdahl, Jean",Production,Kelley Spirea,Production Technician I,M,2014-11-10,,Active,Active,N/A-StillEmployed,48888.00,59643.36,Fully Meets,4.70,5,8,LinkedIn
+10248,"Hudson, Jane",Production,Ketsia Liebig,Production Technician I,F,2012-02-20,,Active,Active,N/A-StillEmployed,55425.00,67618.50,Fully Meets,4.80,4,4,LinkedIn
+10249,"Latif, Mohammed",Production,Kissy Sullivan,Production Technician II,M,2012-04-02,2013-04-15,Voluntarily Terminated,Voluntary,more money,61962.00,75593.64,Fully Meets,4.90,3,20,Google Search
+10250,"Bacong, Alejandro",IT/IS,Peter Monroe,IT Support,M,2015-01-05,,Active,Active,N/A-StillEmployed,50178.00,62722.50,Fully Meets,5.00,5,16,Indeed
+10251,"Lecter, Hannibal",Production,Elijiah Gray,Production Technician I,M,2012-05-14,,Active,Active,N/A-StillEmployed,64738.00,78980.36,Fully Meets,4.10,3,10,Google Search
+10252,"Baczenski, Rachael",Production,David Stanley,Production Technician I,F,2011-01-10,2017-01-12,Voluntarily Terminated,Voluntary,Another position,54670.00,66697.40,Fully Meets,4.20,4,12,Diversity Job Fair
+10253,"Villanueva, Noah",Sales,John Smith,Area Sales Manager,M,2012-03-05,,Active,Active,N/A-StillEmployed,55875.00,69005.63,Fully Meets,4.50,4,11,Website
+10254,"Motlagh,  Dawn",Production,Elijiah Gray,Production Technician I,F,2013-04-01,,Active,Active,N/A-StillEmployed,63430.00,77384.60,Fully Meets,4.40,4,18,LinkedIn
+10255,"Givens, Myriam",Sales,Lynn Daneault,Area Sales Manager,F,2015-02-16,,Active,Active,N/A-StillEmployed,61555.00,76020.43,Fully Meets,4.50,5,20,Indeed
+10256,"Goyal, Roxana",Production,Kissy Sullivan,Production Technician I,F,2013-08-19,,Active,Active,N/A-StillEmployed,49256.00,60092.32,Fully Meets,4.10,5,3,LinkedIn
+10257,"Gaul, Barbara",Production,Kelley Spirea,Production Technician I,F,2011-05-16,,Active,Active,N/A-StillEmployed,53171.00,64868.62,Fully Meets,4.20,4,12,LinkedIn
+10258,"Fraval, Maruk",Sales,Lynn Daneault,Area Sales Manager,M,2011-09-06,,Active,Active,N/A-StillEmployed,67251.00,83054.99,Fully Meets,4.30,3,7,CareerBuilder
+10259,"Pearson, Randall",IT/IS,Simon Roup,Data Analyst,M,2014-12-01,2016-05-01,Voluntarily Terminated,Voluntary,performance,93093.00,116366.25,Fully Meets,4.70,4,19,Employee Referral
+10260,"Sadki, Nore",Production,Michael Albert,Production Technician I,M,2009-01-05,2018-07-30,Voluntarily Terminated,Voluntary,relocation out of area,46428.00,56642.16,Fully Meets,4.60,5,7,Google Search
+10261,"Cockel, James",Production,David Stanley,Production Technician I,M,2013-07-08,,Active,Active,N/A-StillEmployed,63108.00,76991.76,Fully Meets,4.40,5,3,Employee Referral
+10262,"Purinton, Janine",Production,Kissy Sullivan,Production Technician I,F,2012-09-24,2013-06-18,Voluntarily Terminated,Voluntary,unhappy,46430.00,56644.60,Fully Meets,4.50,5,16,Indeed
+10263,"Faller, Megan",Production,Elijiah Gray,Production Technician II,F,2014-07-07,,Active,Active,N/A-StillEmployed,71776.00,87566.72,Fully Meets,4.40,5,17,LinkedIn
+10264,"Williams, Jacquelyn",Production,Ketsia Liebig,Production Technician I,F,2012-01-09,2015-06-27,Voluntarily Terminated,Voluntary,relocation out of area,59728.00,72868.16,Fully Meets,4.30,4,16,Diversity Job Fair
+10265,"Barone, Francesco  A",Production,Kelley Spirea,Production Technician I,M,2012-02-20,,Active,Active,N/A-StillEmployed,58709.00,71624.98,Fully Meets,4.60,4,7,Google Search
+10266,"Stoica, Rick",Production,Kelley Spirea,Production Technician I,M,2014-02-17,,Active,Active,N/A-StillEmployed,61355.00,74853.10,Fully Meets,4.70,3,4,LinkedIn
+10267,"Bondwell, Betsy",Production,Elijiah Gray,Production Technician II,F,2011-01-10,2014-04-04,Voluntarily Terminated,Voluntary,career change,57815.00,70534.30,Fully Meets,4.80,5,5,Google Search
+10268,"Thibaud, Kenneth",Production,Webster Butler,Production Technician II,M,2007-06-25,2010-08-30,Voluntarily Terminated,Voluntary,military,67176.00,81954.72,Fully Meets,4.10,4,15,Other
+10269,"Close, Phil",Production,David Stanley,Production Technician II,M,2010-08-30,2011-09-26,Voluntarily Terminated,Voluntary,career change,59369.00,72430.18,Fully Meets,4.20,4,6,Indeed
+10270,"Trzeciak, Cybil",Production,Amy Dunn,Production Technician II,F,2011-01-10,2014-07-02,Voluntarily Terminated,Voluntary,unhappy,74813.00,91271.86,Fully Meets,4.40,3,5,LinkedIn
+10271,"Zima, Colleen",Production,David Stanley,Production Technician I,F,2014-09-29,,Active,Active,N/A-StillEmployed,45046.00,54956.12,Fully Meets,4.50,5,2,LinkedIn
+10272,"Houlihan, Debra",Sales,Janet King,Director of Sales,F,2014-05-05,,Active,Active,N/A-StillEmployed,180000.00,222300.00,Fully Meets,4.50,4,19,LinkedIn
+10273,"Galia, Lisa",IT/IS,Eric Dougall,IT Support,F,2010-05-01,,Active,Active,N/A-StillEmployed,65707.00,82133.75,Fully Meets,4.70,4,1,LinkedIn
+10274,"Wallace, Courtney  E",Production,Janet King,Production Manager,F,2011-09-26,2012-01-02,Voluntarily Terminated,Voluntary,Another position,80512.00,98224.64,Fully Meets,4.50,3,5,Diversity Job Fair
+10275,"Cloninger, Jennifer",Production,Brannon Miller,Production Technician II,F,2011-05-16,2013-01-07,Voluntarily Terminated,Voluntary,unhappy,64066.00,78160.52,Fully Meets,4.20,5,9,Google Search
+10276,"Dickinson, Geoff",Production,Ketsia Liebig,Production Technician I,M,2014-05-12,,Active,Active,N/A-StillEmployed,51259.00,62535.98,Fully Meets,4.30,4,1,Indeed
+10277,"Becker, Scott",Production,Webster Butler,Production Technician I,M,2013-07-08,,Active,Active,N/A-StillEmployed,53250.00,64965.00,Fully Meets,4.20,4,13,LinkedIn
+10278,"Stanford,Barbara  M",Production,Kissy Sullivan,Production Technician I,F,2011-01-10,,Active,Active,N/A-StillEmployed,47961.00,58512.42,Fully Meets,4.10,4,9,Google Search
+10279,"Mangal, Debbie",Production,Brannon Miller,Production Technician I,F,2013-11-11,,Active,Active,N/A-StillEmployed,61349.00,74845.78,Fully Meets,4.10,3,11,LinkedIn
+10280,"Estremera, Miguel",Production,Michael Albert,Production Technician I,M,2012-04-02,2018-09-27,Terminated for Cause,Involuntary,attendance,60340.00,73614.80,Needs Improvement,5.00,4,16,Google Search
+10281,"Owad, Clinton",Production,Michael Albert,Production Technician I,M,2014-02-17,,Active,Active,N/A-StillEmployed,53060.00,64733.20,Needs Improvement,4.25,3,6,LinkedIn
+10282,"Corleone, Michael",Production,Janet King,Production Manager,M,2010-07-20,,Active,Active,N/A-StillEmployed,68051.00,83022.22,Needs Improvement,4.13,2,3,CareerBuilder
+10283,"Gilles, Alex",Production,Webster Butler,Production Technician I,M,2012-04-02,2015-06-25,Voluntarily Terminated,Voluntary,military,54933.00,67018.26,Needs Improvement,3.97,4,15,Diversity Job Fair
+10284,"DiNocco, Lily",Production,Brannon Miller,Production Technician I,F,2013-01-07,,Active,Active,N/A-StillEmployed,61584.00,75132.48,Needs Improvement,3.88,4,6,Indeed
+10285,"Robinson, Cherly",Production,Ketsia Liebig,Production Technician I,F,2011-01-10,2016-05-17,Terminated for Cause,Involuntary,attendance,61422.00,74934.84,Needs Improvement,3.60,3,16,Indeed
+10286,"Smith, Martin",Production,Webster Butler,Production Technician I,M,2011-01-10,2017-12-28,Voluntarily Terminated,Voluntary,career change,53564.00,65348.08,Needs Improvement,3.54,5,15,Google Search
+10287,"Trang, Mei",Production,David Stanley,Production Technician I,F,2014-02-17,,Active,Active,N/A-StillEmployed,63025.00,76890.50,Needs Improvement,2.44,5,18,LinkedIn
+10288,"Monroe, Peter",IT/IS,Jennifer Zamora,IT Manager - Infra,M,2012-02-15,,Active,Active,N/A-StillEmployed,157000.00,196250.00,Needs Improvement,2.39,3,13,Diversity Job Fair
+10289,"Immediato, Walter",Production,Janet King,Production Manager,M,2011-02-21,2012-09-24,Voluntarily Terminated,Voluntary,unhappy,83082.00,101360.04,Needs Improvement,2.34,2,4,Indeed
+10290,"Exantus, Susan",Software Engineering,Alex Sweetwater,Software Engineer,F,2011-05-02,2013-06-05,Terminated for Cause,Involuntary,attendance,99280.00,125092.80,Needs Improvement,2.10,5,19,Indeed
+10291,"Smith, John",Sales,Debra Houlihan,Sales Manager,M,2014-05-18,,Active,Active,N/A-StillEmployed,72992.00,90145.12,Needs Improvement,2.40,4,16,Diversity Job Fair
+10292,"Cole, Spencer",Production,Kissy Sullivan,Production Technician I,M,2011-07-11,2016-09-23,Terminated for Cause,Involuntary,performance,59144.00,72155.68,Needs Improvement,2.00,3,16,LinkedIn
+10293,"Wallace, Theresa",Production,Elijiah Gray,Production Technician I,F,2012-08-13,2015-09-01,Voluntarily Terminated,Voluntary,career change,50274.00,61334.28,Needs Improvement,2.50,3,13,CareerBuilder
+10294,"Blount, Dianna",Production,Michael Albert,Production Technician II,F,2011-04-04,,Active,Active,N/A-StillEmployed,66441.00,81058.02,Needs Improvement,2.00,3,3,CareerBuilder
+10295,"Saar-Beckles, Melinda",Production,Kelley Spirea,Production Technician I,F,2016-07-04,,Active,Active,N/A-StillEmployed,47750.00,58255.00,Needs Improvement,2.60,4,4,Diversity Job Fair
+10296,"Evensen, April",Production,Elijiah Gray,Production Technician I,F,2014-02-17,2018-02-25,Terminated for Cause,Involuntary,"no-call, no-show",59124.00,72131.28,Needs Improvement,2.30,3,19,Google Search
+10297,"Pelletier, Ermine",Production,Amy Dunn,Production Technician II,F,2011-07-05,2015-09-15,Voluntarily Terminated,Voluntary,unhappy,60270.00,73529.40,Needs Improvement,2.40,5,2,CareerBuilder
+10298,"Miller, Ned",Production,Brannon Miller,Production Technician II,M,2011-08-15,2014-09-04,Voluntarily Terminated,Voluntary,unhappy,55800.00,68076.00,PIP,3.00,2,6,LinkedIn
+10299,"Erilus, Angela",Production,Michael Albert,Production Technician II,F,2014-07-07,,Active,Active,N/A-StillEmployed,56847.00,69353.34,PIP,3.00,1,5,Indeed
+10300,"Gonzalez, Juan",Production,Brannon Miller,Production Technician II,M,2010-04-26,2011-05-30,Voluntarily Terminated,Voluntary,career change,68898.00,84055.56,PIP,3.00,3,10,Diversity Job Fair
+10301,"Ybarra, Catherine",Production,Brannon Miller,Production Technician I,F,2008-09-02,2015-09-29,Voluntarily Terminated,Voluntary,Another position,48513.00,59185.86,PIP,3.20,2,4,Google Search
+10302,"Sparks, Taylor",Production,Brannon Miller,Production Technician I,F,2012-02-20,,Active,Active,N/A-StillEmployed,64021.00,78105.62,PIP,2.40,2,20,Indeed
+10303,"O'hare, Lynn",Production,Kissy Sullivan,Production Technician I,F,2014-03-31,2018-05-01,Terminated for Cause,Involuntary,performance,52674.00,64262.28,PIP,2.33,2,3,LinkedIn
+10304,"Dietrich, Jenna",Sales,John Smith,Area Sales Manager,F,2012-02-20,,Active,Active,N/A-StillEmployed,59231.00,73150.29,PIP,2.30,1,17,Website
+10305,"Forrest, Alex",Sales,Lynn Daneault,Area Sales Manager,M,2014-09-29,2018-08-19,Terminated for Cause,Involuntary,Fatal attraction,70187.00,86680.95,PIP,2.00,5,7,Employee Referral
+10306,"Delarge, Alex",Sales,John Smith,Area Sales Manager,M,2014-09-29,,Active,Active,N/A-StillEmployed,61568.00,76036.48,PIP,1.93,3,5,Indeed
+10307,"Stansfield, Norman",Sales,Lynn Daneault,Area Sales Manager,M,2014-05-12,,Active,Active,N/A-StillEmployed,58273.00,71967.16,PIP,1.81,2,5,Website
+10308,"Fernandes, Nilson",Production,Amy Dunn,Production Technician I,M,2015-05-11,,Active,Active,N/A-StillEmployed,64057.00,78149.54,PIP,1.56,5,15,Indeed
+10309,"Fett, Boba",IT/IS,Peter Monroe,Network Engineer,M,2015-03-30,,Active,Active,N/A-StillEmployed,53366.00,66707.50,PIP,1.20,3,2,LinkedIn
+10310,"Desimone, Carl",Production,Amy Dunn,Production Technician I,M,2014-07-07,,Active,Active,N/A-StillEmployed,53189.00,64890.58,PIP,1.12,2,9,Indeed
+10311,"Dee, Randy",Production,Brannon Miller,Production Technician I,M,2018-07-09,,Active,Active,N/A-StillEmployed,56991.00,69529.02,Fully Meets,4.30,4,2,Indeed
